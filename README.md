@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-11-29T07:19:33Z` · 当前公开 Stars：**396** · 已分类：**361**
+> 最近成功检查：`2026-11-29T20:27:49Z` · 当前公开 Stars：**400** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -225,7 +225,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [appshubcc/Bettbox](https://github.com/appshubcc/Bettbox) — 基于 Mihomo 的网络分流与 DNS 调试客户端，提供桌面、移动端及电视适配。
 - [SagerNet/sing-box](https://github.com/SagerNet/sing-box) — 提供可配置入站、出站与路由规则的通用代理平台。
 - [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) — 按 Windows、macOS、Linux、移动端和路由器组织网络工具与教程入口。
-- [Vialibrex/FlClash](https://github.com/Vialibrex/FlClash) — 基于 Mihomo 的跨平台代理客户端，提供订阅管理、规则分流、TUN 与连接观察。
+- [concord-net/FlClash](https://github.com/concord-net/FlClash) — 基于 Mihomo 的跨平台代理客户端，提供订阅管理、规则分流、TUN 与连接观察。
 - [yding-git/personal-edge-proxy](https://github.com/yding-git/personal-edge-proxy) — 通过示例与文档说明 HY2、REALITY、WARP 和固定 SOCKS5 的入口、出口分工。
 - [openwrt/openwrt](https://github.com/openwrt/openwrt) — 为嵌入式设备提供可安装软件包、可定制的 Linux 系统与固件构建体系。
 - [XTLS/Xray-core](https://github.com/XTLS/Xray-core) — 实现 Xray 网络代理核心，并提供 VLESS、XTLS、REALITY 等相关配置与生态入口。
@@ -453,8 +453,12 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（35）
+### 待分类（39）
 
+- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) wi…
+- [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) — Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) — Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- [xikhar/papercraft](https://github.com/xikhar/papercraft) — Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) — An (experimental) CLI for the Gemini API
 - [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) — Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。
 - [liseami/CCBaga](https://github.com/liseami/CCBaga) — 暂无 GitHub 描述。
