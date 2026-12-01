@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-11-30T08:10:31Z` · 当前公开 Stars：**400** · 已分类：**361**
+> 最近成功检查：`2026-12-01T01:55:10Z` · 当前公开 Stars：**401** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -453,8 +453,9 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（39）
+### 待分类（40）
 
+- [Xanerix/guoapp](https://github.com/Xanerix/guoapp) — Flutter 多端独立影视应用
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) wi…
 - [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) — Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — Skills, prompts, and scripts used to build and reproduce Gemini model demos
@@ -491,7 +492,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) — 暂无 GitHub 描述。
 - [seedds/nxnative](https://github.com/seedds/nxnative) — Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)
 - [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) — Programmer's guide about how to cook at home.
-- [DUNHKpcc/Claude-Guardian](https://github.com/DUNHKpcc/Claude-Guardian) — Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, n…
+- [Claude-Guardian/Claude-Guardian](https://github.com/Claude-Guardian/Claude-Guardian) — Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, n…
 - [everett7623/airport-recommendations-2026](https://github.com/everett7623/airport-recommendations-2026) — 2026 机场推荐清单 \| 免费试用/性价比/专线/按量计费 \| 60+机场实测 \| 每日更新
 - [OpenMili/aimili-vpngate](https://github.com/OpenMili/aimili-vpngate) — aimili-vpngate是一个借助vpngate.net让Linux用干净ip出站的代理工具。
 
