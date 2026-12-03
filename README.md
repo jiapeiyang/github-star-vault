@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-02T02:14:43Z` · 当前公开 Stars：**401** · 已分类：**361**
+> 最近成功检查：`2026-12-03T07:07:23Z` · 当前公开 Stars：**402** · 已分类：**362**
 
 
 ### AI 与 Agent（37）
@@ -215,7 +215,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [ElemeFE/node-interview](https://github.com/ElemeFE/node-interview) — 整理 Node.js 岗位面试相关问题与知识。
 - [koajs/koa](https://github.com/koajs/koa) — 以中间件组合方式构建 Node.js Web 服务的框架。
 
-### 基础设施、网络与安全（34）
+### 基础设施、网络与安全（35）
 
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) — 默认自动管理 HTTPS 的模块化 Web 服务器，支持反向代理、静态文件和动态配置。
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) — 通过 HTTP、TCP、Ping、DNS 等探测观察服务可用性，并提供通知和公开状态页。
@@ -247,6 +247,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [yonggekkk/sing-box-yg](https://github.com/yonggekkk/sing-box-yg) — 面向 VPS 与特定托管平台管理 sing-box 多协议配置及本地订阅的脚本合集。
 - [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) — 连接本地或私有源站与 Cloudflare 网络的 Tunnel 命令行客户端。
 - [qingchencloud/cftunnel](https://github.com/qingchencloud/cftunnel) — 统一管理 Cloudflare Web 隧道和基于 frp 的自建 TCP/UDP 中继。
+- [DanOps-1/Gpt-Agreement-Payment](https://github.com/DanOps-1/Gpt-Agreement-Payment) — 研究订阅支付、授权回调和认证状态衔接的协议重放项目。
 - [ineo6/hosts](https://github.com/ineo6/hosts) — 提供 GitHub 域名映射与本地探测服务，辅助排查特定网络下的访问问题。
 - [awesome-vpn/awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) — 整理多种客户端格式的公开代理订阅列表。
 - [EtherDream/jsproxy](https://github.com/EtherDream/jsproxy) — 基于 ServiceWorker 实现的浏览器在线代理。
