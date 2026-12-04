@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-03T07:07:23Z` · 当前公开 Stars：**402** · 已分类：**362**
+> 最近成功检查：`2026-12-04T07:52:04Z` · 当前公开 Stars：**402** · 已分类：**362**
 
 
 ### AI 与 Agent（37）
