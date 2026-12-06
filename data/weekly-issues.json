@@ -608,6 +608,82 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-07",
+      "number": 9,
+      "week_end": "2026-12-13",
+      "generated_at": "2026-12-06T20:26:45+00:00",
+      "facts_checked_at": "2026-12-06T20:26:40Z",
+      "selection_version": 1,
+      "editorial": {
+        "id": "web-client",
+        "title": "重新翻开，前端的那一页",
+        "intro": "从知识地图到具体交互，重新连接那些曾让你点下 Star 的前端项目。",
+        "question": "它补上了前端工作中的哪一块？今天再用，还需要确认哪些版本与环境前提？"
+      },
+      "entries": [
+        {
+          "repo_id": 73999402,
+          "slot": "lead",
+          "selection": {
+            "name": "HerbertKarajan/Fe-Interview-questions",
+            "category": "web-client",
+            "category_label": "Web、前端与跨端",
+            "starred_at": "2021-07-01T04:13:54Z",
+            "age_days": 1985,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 3402537,
+          "slot": "theme",
+          "selection": {
+            "name": "h5bp/Front-end-Developer-Interview-Questions",
+            "category": "web-client",
+            "category_label": "Web、前端与跨端",
+            "starred_at": "2021-06-18T03:41:31Z",
+            "age_days": 1998,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 35810174,
+          "slot": "theme",
+          "selection": {
+            "name": "electron-react-boilerplate/electron-react-boilerplate",
+            "category": "web-client",
+            "category_label": "Web、前端与跨端",
+            "starred_at": "2021-07-07T12:48:31Z",
+            "age_days": 1979,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 1119232564,
+          "slot": "discovery",
+          "selection": {
+            "name": "yzfly/awesome-skills-zh",
+            "category": "ai-agent",
+            "category_label": "AI 与 Agent",
+            "starred_at": "2026-09-04T12:54:28Z",
+            "age_days": 94,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 663900193,
+          "slot": "discovery",
+          "selection": {
+            "name": "sxyazi/yazi",
+            "category": "devtools-automation",
+            "category_label": "开发者工具与自动化",
+            "starred_at": "2026-06-09T11:58:07Z",
+            "age_days": 181,
+            "last_featured_week": null
+          }
+        }
+      ]
     }
   ]
 }
