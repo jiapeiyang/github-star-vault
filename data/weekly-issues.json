@@ -684,6 +684,82 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-14",
+      "number": 10,
+      "week_end": "2026-12-20",
+      "generated_at": "2026-12-14T07:48:43+00:00",
+      "facts_checked_at": "2026-12-14T07:48:35Z",
+      "selection_version": 1,
+      "editorial": {
+        "id": "devtools-automation",
+        "title": "让重复的事，少做一次",
+        "intro": "翻回收藏过的开发工具，看看哪一步重复操作值得交给工具。",
+        "question": "它接收什么输入、交付什么结果？哪些步骤仍然需要人来确认？"
+      },
+      "entries": [
+        {
+          "repo_id": 1142423471,
+          "slot": "lead",
+          "selection": {
+            "name": "mindfold-ai/Trellis",
+            "category": "devtools-automation",
+            "category_label": "开发者工具与自动化",
+            "starred_at": "2026-06-14T16:49:19Z",
+            "age_days": 182,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 1266884317,
+          "slot": "theme",
+          "selection": {
+            "name": "kunchenguid/firstmate",
+            "category": "devtools-automation",
+            "category_label": "开发者工具与自动化",
+            "starred_at": "2026-09-02T17:42:37Z",
+            "age_days": 102,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 1179074781,
+          "slot": "theme",
+          "selection": {
+            "name": "deepcoldy/botmux",
+            "category": "devtools-automation",
+            "category_label": "开发者工具与自动化",
+            "starred_at": "2026-08-23T07:10:39Z",
+            "age_days": 113,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 137583435,
+          "slot": "discovery",
+          "selection": {
+            "name": "adam-golab/react-developer-roadmap",
+            "category": "web-client",
+            "category_label": "Web、前端与跨端",
+            "starred_at": "2018-11-28T05:23:40Z",
+            "age_days": 2938,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 1212163658,
+          "slot": "discovery",
+          "selection": {
+            "name": "kangarooking/cangjie-skill",
+            "category": "ai-agent",
+            "category_label": "AI 与 Agent",
+            "starred_at": "2026-09-03T03:24:50Z",
+            "age_days": 102,
+            "last_featured_week": null
+          }
+        }
+      ]
     }
   ]
 }
