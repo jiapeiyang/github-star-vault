@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-14T07:48:35Z` · 当前公开 Stars：**409** · 已分类：**362**
+> 最近成功检查：`2026-12-15T10:01:37Z` · 当前公开 Stars：**409** · 已分类：**362**
 
 
 ### AI 与 Agent（37）
@@ -456,7 +456,7 @@ GITHUB_PAGES=true npm --prefix app run build
 
 ### 待分类（47）
 
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) — 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
 - [backnotprop/pstack](https://github.com/backnotprop/pstack) — Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
 - [Dgkncn/google-qr-sms-auto-helper](https://github.com/Dgkncn/google-qr-sms-auto-helper) — 一键全自动将 Google 桌面端强制跨设备扫码验证降级并自动弹出短信手机号输入框 (Based on havenicec/google-qr-sms-helper)
