@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-15T10:01:37Z` · 当前公开 Stars：**409** · 已分类：**362**
+> 最近成功检查：`2026-12-16T05:54:36Z` · 当前公开 Stars：**409** · 已分类：**362**
 
 
 ### AI 与 Agent（37）
@@ -336,7 +336,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) — 用按任务规模调整的技能流程，连接需求澄清、方案设计与验证交付。
 - [Dailin521/codex-provider-sync](https://github.com/Dailin521/codex-provider-sync) — 对齐 Codex 会话与 SQLite 的 Provider 元数据，帮助恢复切换供应商后的历史可见性。
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 用技能压缩代理说明文字，并可选以本地代理压缩发送给模型的输入。
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — 结合语法解析与代理归纳，将代码结构和业务关系变成交互知识图。
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) — 结合语法解析与代理归纳，将代码结构和业务关系变成交互知识图。
 - [abhigyanpatwari/GitNexus](https://github.com/abhigyanpatwari/GitNexus) — 将代码索引为调用与依赖图，并通过 MCP 向代理提供结构化上下文。
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) — 为多种编码宿主提供规划、测试、审查、Hooks 与会话管理能力的工程工具集。
 - [PlayCover/keymaps](https://github.com/PlayCover/keymaps) — 按应用收集 PlayCover 的社区键鼠映射配置文件。
