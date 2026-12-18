@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-17T22:00:05Z` · 当前公开 Stars：**410** · 已分类：**362**
+> 最近成功检查：`2026-12-18T05:14:29Z` · 当前公开 Stars：**411** · 已分类：**362**
 
 
 ### AI 与 Agent（37）
@@ -454,8 +454,9 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（48）
+### 待分类（49）
 
+- [PopostAI/popost](https://github.com/PopostAI/popost) — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects.…
 - [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps) — Discover the best mac apps
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
