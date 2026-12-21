@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-21T05:30:44Z` · 当前公开 Stars：**411** · 已分类：**362**
+> 最近成功检查：`2026-12-21T15:04:43Z` · 当前公开 Stars：**410** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -438,7 +438,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [InterviewMap/CS-Interview-Knowledge-Map](https://github.com/InterviewMap/CS-Interview-Knowledge-Map) — 汇集语言、浏览器、网络和算法等面试知识。
 - [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) — 通过短篇文章和代码片段讲解开发知识。
 
-### 商业与行业应用（13）
+### 商业与行业应用（12）
 
 - [dimthink/PriceAI](https://github.com/dimthink/PriceAI) — 分别整理官方订阅、第三方卡网与 API 渠道的价格、库存、倍率和来源信息。
 - [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) — 整理中小学数学、英语与物理知识点、先修关系及题库，并提供关系浏览和诊断演示。
@@ -446,7 +446,6 @@ GITHUB_PAGES=true npm --prefix app run build
 - [mizorewww/x_gift_bot](https://github.com/mizorewww/x_gift_bot) — 围绕 X Premium 礼品提供兑换页、管理后台与订单处理，并带有不连接真实服务的示例预览。
 - [hoochanlon/hamuleite](https://github.com/hoochanlon/hamuleite) — 按社会科学、教育、金融研究与生活议题组织资料和外部资源入口。
 - [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) — 包含动作分类、器械、目标肌群、多语言步骤及配套媒体的健身动作数据集。
-- [rosemarycox5334-debug/PA_Agent](https://github.com/rosemarycox5334-debug/PA_Agent) — 读取结构化 K 线并分阶段生成价格行为诊断与决策参考的桌面分析工具。
 - [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) — 把公开行情和财务资料组织成多维个股分析、估值及角色视角报告的技能。
 - [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 将新闻、地图、基础设施与市场信号集中展示的全球态势仪表盘。
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) — 聚合自选股行情、新闻和模型分析，生成可回看报告并支持定时推送的应用。
