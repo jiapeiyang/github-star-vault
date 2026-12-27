@@ -836,6 +836,82 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-28",
+      "number": 12,
+      "week_end": "2027-01-03",
+      "generated_at": "2026-12-27T22:11:50+00:00",
+      "facts_checked_at": "2026-12-27T22:11:44Z",
+      "selection_version": 1,
+      "editorial": {
+        "id": "backend-data",
+        "title": "顺着数据，读懂系统",
+        "intro": "从数据怎样进入、保存到被使用，重看收藏中的后端与数据项目。",
+        "question": "数据流经哪些环节？部署、权限和持久化分别由谁负责？"
+      },
+      "entries": [
+        {
+          "repo_id": 9207396,
+          "slot": "lead",
+          "selection": {
+            "name": "functionscope/Node-Excel-Export",
+            "category": "backend-data",
+            "category_label": "后端与数据",
+            "starred_at": "2017-07-10T02:10:31Z",
+            "age_days": 3458,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 11551538,
+          "slot": "theme",
+          "selection": {
+            "name": "koajs/koa",
+            "category": "backend-data",
+            "category_label": "后端与数据",
+            "starred_at": "2017-03-08T01:29:06Z",
+            "age_days": 3582,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 58032138,
+          "slot": "theme",
+          "selection": {
+            "name": "yjhjstz/deep-into-node",
+            "category": "backend-data",
+            "category_label": "后端与数据",
+            "starred_at": "2021-07-01T04:10:40Z",
+            "age_days": 2006,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 1350587124,
+          "slot": "discovery",
+          "selection": {
+            "name": "Sac-Y/MiniMax-H3-Cloud",
+            "category": "design-content",
+            "category_label": "设计、图像与内容创作",
+            "starred_at": "2026-08-31T07:10:13Z",
+            "age_days": 119,
+            "last_featured_week": null
+          }
+        },
+        {
+          "repo_id": 134949638,
+          "slot": "discovery",
+          "selection": {
+            "name": "hoochanlon/fq-book",
+            "category": "infra-security",
+            "category_label": "基础设施、网络与安全",
+            "starred_at": "2026-09-21T03:30:20Z",
+            "age_days": 98,
+            "last_featured_week": null
+          }
+        }
+      ]
     }
   ]
 }
