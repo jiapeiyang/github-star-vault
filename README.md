@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-29T01:49:38Z` · 当前公开 Stars：**412** · 已分类：**361**
+> 最近成功检查：`2026-12-29T14:57:20Z` · 当前公开 Stars：**416** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -79,7 +79,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [yzfly/awesome-skills-zh](https://github.com/yzfly/awesome-skills-zh) — 中文 Agent Skills 与工具资源目录。
 - [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills) — Agent Skills 入门与资源推荐合集。
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — 把技术书籍 PDF 转为可供智能体使用的 Skill。
-- [datawhalechina/Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) — 汇集 Agent 学习路线和资料。
+- [datawhalechina/agent-learning-hub](https://github.com/datawhalechina/agent-learning-hub) — 汇集 Agent 学习路线和资料。
 - [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) — 从零构建智能体的原理与实践教程。
 - [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) — 将图书、长视频和播客内容转为 Skills。
 - [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent) — 围绕电脑操作和任务自动化构建智能体与技能树。
@@ -453,8 +453,12 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（51）
+### 待分类（55）
 
+- [Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) — Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driv…
+- [ClimbSnail/HoloCubic_AIO](https://github.com/ClimbSnail/HoloCubic_AIO) — HoloCubic超多功能AIO固件 基于esp32-arduino的天气时钟、相册、视频播放、桌面投屏、web服务、bilibili粉丝等
+- [peng-zhihui/HoloCubic](https://github.com/peng-zhihui/HoloCubic) — 带网络功能的伪全息透明显示桌面站
+- [cursor/plugins](https://github.com/cursor/plugins) — Cursor plugin specification and official plugins
 - [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) — Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
 - [JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) — 暂无 GitHub 描述。
 - [PopostAI/popost](https://github.com/PopostAI/popost) — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects.…
