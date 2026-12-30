@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-30T06:12:39Z` · 当前公开 Stars：**416** · 已分类：**361**
+> 最近成功检查：`2026-12-30T14:14:43Z` · 当前公开 Stars：**418** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -453,8 +453,10 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（55）
+### 待分类（57）
 
+- [EKKOLearnAI/inch-away](https://github.com/EKKOLearnAI/inch-away) — 《一寸远方》Three.js 微缩旅行游戏 · 独立重构工程
+- [poteto/noodle](https://github.com/poteto/noodle) — Orchestrate agents using skills
 - [Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) — Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driv…
 - [ClimbSnail/HoloCubic_AIO](https://github.com/ClimbSnail/HoloCubic_AIO) — HoloCubic超多功能AIO固件 基于esp32-arduino的天气时钟、相册、视频播放、桌面投屏、web服务、bilibili粉丝等
 - [peng-zhihui/HoloCubic](https://github.com/peng-zhihui/HoloCubic) — 带网络功能的伪全息透明显示桌面站
