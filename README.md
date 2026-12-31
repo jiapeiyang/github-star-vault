@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2026-12-31T06:11:32Z` · 当前公开 Stars：**418** · 已分类：**361**
+> 最近成功检查：`2026-12-31T14:26:36Z` · 当前公开 Stars：**418** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -510,7 +510,7 @@ GITHUB_PAGES=true npm --prefix app run build
 - [seedds/nxnative](https://github.com/seedds/nxnative) — Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)
 - [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) — Programmer's guide about how to cook at home.
 - [Claude-Guardian/Claude-Guardian](https://github.com/Claude-Guardian/Claude-Guardian) — Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, n…
-- [everett7623/airport-recommendations-2026](https://github.com/everett7623/airport-recommendations-2026) — 2026 机场推荐清单 \| 免费试用/性价比/专线/按量计费 \| 60+机场实测 \| 每日更新
+- [everett7623/airport-recommendations](https://github.com/everett7623/airport-recommendations) — 2027 机场推荐清单 \| 免费试用/性价比/专线/按量计费 \| 风险观察与下架记录 \| 每日自动同步 VPSKnow
 - [OpenMili/aimili-vpngate](https://github.com/OpenMili/aimili-vpngate) — aimili-vpngate是一个借助vpngate.net让Linux用干净ip出站的代理工具。
 
 <!-- STAR_VAULT:CATALOG:END -->
