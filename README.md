@@ -65,7 +65,7 @@ GITHUB_PAGES=true npm --prefix app run build
 <!-- STAR_VAULT:CATALOG:START -->
 ## 自动生成的项目索引
 
-> 最近成功检查：`2027-01-01T06:45:42Z` · 当前公开 Stars：**418** · 已分类：**361**
+> 最近成功检查：`2027-01-01T19:47:18Z` · 当前公开 Stars：**419** · 已分类：**361**
 
 
 ### AI 与 Agent（37）
@@ -453,8 +453,9 @@ GITHUB_PAGES=true npm --prefix app run build
 - [nocobase/nocobase](https://github.com/nocobase/nocobase) — 以数据模型、权限、工作流和插件为基础，通过可视化与代理共同搭建业务系统的平台。
 - [xiaolai/regular-investing-in-box](https://github.com/xiaolai/regular-investing-in-box) — 介绍定投理念与长期投资方法的公开读物。
 
-### 待分类（57）
+### 待分类（58）
 
+- [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) — gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code…
 - [EKKOLearnAI/inch-away](https://github.com/EKKOLearnAI/inch-away) — 《一寸远方》Three.js 微缩旅行游戏 · 独立重构工程
 - [poteto/noodle](https://github.com/poteto/noodle) — Orchestrate agents using skills
 - [Bodmer/TFT_eSPI](https://github.com/Bodmer/TFT_eSPI) — Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driv…
